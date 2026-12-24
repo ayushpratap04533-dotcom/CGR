@@ -1,0 +1,6 @@
+{
+  "name": "WholesaleFlow AI",
+  "description": "Smart wholesale order drafting, strict catalogue unit validation, human approval workflow, and live status dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

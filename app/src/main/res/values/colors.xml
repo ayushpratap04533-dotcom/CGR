@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wf_navy">#FF102A43</color>
+    <color name="wf_blue">#FF1769AA</color>
+    <color name="wf_green">#FF27A66B</color>
+    <color name="wf_pale">#FFF3F7FA</color>
+    <color name="wf_white">#FFFFFFFF</color>
+    <color name="wf_black">#FF000000</color>
+</resources>

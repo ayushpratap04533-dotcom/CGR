@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">WholesaleFlow AI</string>
+    <string name="app_tagline">Order Easy... Business Smart...!</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_orders">My Orders</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Namaste!</string>
+    <string name="home_subtitle">Your wholesale business, made simpler.</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_quick_actions_sub">Choose how you want to create or review an order</string>
+    <string name="home_summary_pending">Pending</string>
+    <string name="home_summary_clarify">Need clarification</string>
+    <string name="home_summary_approved">Approved</string>
+    <string name="home_summary_total">Total drafts</string>
+    <string name="home_offline_notice">Offline prototype • Sample/demo data • Not connected to WhatsApp</string>
+    <string name="home_shield_title">Flow Shield Security</string>
+    <string name="home_shield_subtitle">Security controls are a planned backend integration</string>
+    <string name="home_notifications_title">Recent Activity</string>
+    <string name="home_notifications_empty">No recent order alerts yet.</string>
+    <string name="home_create_fab">New Order</string>
+
+    <!-- Quick Action Tiles -->
+    <string name="action_one_tap_title">One-Tap Order</string>
+    <string name="action_one_tap_sub">Create an order draft</string>
+    <string name="action_voice_title">Voice Order</string>
+    <string name="action_voice_sub">Speak your order</string>
+    <string name="action_photo_title">Photo Order</string>
+    <string name="action_photo_sub">Scan an order slip</string>
+    <string name="action_smart_check_title">AI Smart Check</string>
+    <string name="action_smart_check_sub">Check products &amp; units</string>
+    <string name="action_approval_title">Human Approval</string>
+    <string name="action_approval_sub">Review before submission</string>
+    <string name="action_live_status_title">Live Status</string>
+    <string name="action_live_status_sub">Track order progress</string>
+
+    <!-- Create Order -->
+    <string name="create_order_title">Create Order</string>
+    <string name="create_order_subtitle">Create a draft for human review</string>
+    <string name="create_customer_label">Customer name</string>
+    <string name="create_customer_placeholder">e.g. Rahul Traders</string>
+    <string name="create_frequent_buyers">Quick-select buyers</string>
+    <string name="create_product_label">Catalogue product</string>
+    <string name="create_quantity_label">Quantity</string>
+    <string name="create_unit_label">Entered unit</string>
+    <string name="create_smart_check_title">AI Smart Check preview</string>
+    <string name="create_smart_check_ok">Unit matches catalogue. Draft will still need human approval.</string>
+    <string name="create_smart_check_mismatch">Unit mismatch: catalogue requires %1$s, but you entered %2$s. Order will be marked NEEDS CLARIFICATION. No unit conversion or guessing.</string>
+    <string name="create_submit_btn">Create Order Draft</string>
+    <string name="create_local_disclaimer">This creates a local demo draft saved on this device. It does not send an external order.</string>
+    <string name="create_success_snackbar">Draft %1$s created (%2$s)</string>
+
+    <!-- My Orders -->
+    <string name="orders_title">My Orders</string>
+    <string name="orders_subtitle">Review drafts and their validation status</string>
+    <string name="orders_filter_all">All</string>
+    <string name="orders_filter_pending">Pending</string>
+    <string name="orders_filter_clarify">Clarify</string>
+    <string name="orders_filter_approved">Approved</string>
+    <string name="orders_filter_rejected">Rejected</string>
+    <string name="orders_approve">Approve</string>
+    <string name="orders_reject">Reject</string>
+    <string name="orders_fix_unit">Fix Unit</string>
+    <string name="orders_approval_disabled">Approval disabled until unit is corrected.</string>
+    <string name="orders_empty_title">No orders in this view</string>
+    <string name="orders_empty_sub">Try switching filters or create a new wholesale order draft.</string>
+    <string name="orders_persistence_note">Drafts are stored locally on this device using Room. Sample data can be reset in Settings.</string>
+    <string name="orders_fix_sheet_title">Clarify Entered Unit</string>
+    <string name="orders_fix_sheet_sub">Catalogue requires %1$s for %2$s (%3$s). Select the corrected unit without auto-converting.</string>
+    <string name="orders_save_unit">Save Updated Unit</string>
+    <string name="orders_undo">Undo</string>
+    <string name="orders_status_updated">Order %1$s marked %2$s</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_subtitle">Live counts for this workspace</string>
+    <string name="dashboard_breakdown_title">Status Breakdown</string>
+    <string name="dashboard_catalogue_title">Units by Catalogue SKU</string>
+    <string name="dashboard_recent_title">Order Readiness</string>
+    <string name="dashboard_ready_rate">Approval Ready</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Workspace settings &amp; planned integrations</string>
+    <string name="settings_business_profile">Business Profile</string>
+    <string name="settings_business_edit">Edit</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_catalogue_title">Product Catalogue</string>
+    <string name="settings_planned_section">Planned Backend Integrations</string>
+    <string name="settings_shield_detail">Server-side login lockout, OTP and recovery are not yet connected.</string>
+    <string name="settings_password_title">Password policy</string>
+    <string name="settings_password_detail">Planned: letters, numbers and special symbols; minimum 8 characters.</string>
+    <string name="settings_roles_title">User Roles</string>
+    <string name="settings_roles_detail">Owner, Manager and Staff permissions require backend enforcement.</string>
+    <string name="settings_sound_title">Sound &amp; Volume</string>
+    <string name="settings_sound_detail">Separate action sounds, mute and volume control are planned.</string>
+    <string name="settings_reset_title">Reset Sample Data</string>
+    <string name="settings_reset_sub">Restore the original two demo wholesale orders</string>
+    <string name="settings_reset_confirm_title">Reset demo orders?</string>
+    <string name="settings_reset_confirm_body">This will replace current local drafts with the original sample orders (WF-DEMO-001 and WF-DEMO-002).</string>
+    <string name="settings_reset_done">Demo orders restored</string>
+
+    <!-- Feature Previews -->
+    <string name="feature_preview_badge">OFFLINE PREVIEW</string>
+    <string name="feature_not_connected">This feature is not connected to a live service yet.</string>
+    <string name="feature_voice_body">Speech capture and speech-to-text will require microphone permission and a tested speech service.</string>
+    <string name="feature_photo_body">Photo capture and OCR extraction will require an image recognition service. You can preview a local order slip image below using Android Photo Picker (no storage permission required).</string>
+    <string name="feature_pick_photo">Select Order Slip Image</string>
+    <string name="feature_change_photo">Choose Another Image</string>
+    <string name="feature_smart_check_body">Test any catalogue SKU and entered unit below using the same local validation rule used by Create Order. Full natural-language AI is a later backend integration.</string>
+    <string name="feature_live_status_sub">Real-time status progress for local order drafts</string>
+    <string name="feature_go_create">Create Order Manually</string>
+
+    <!-- Badges -->
+    <string name="badge_planned">Planned</string>
+    <string name="badge_local">Local Rule</string>
+    <string name="badge_verified">Verified</string>
+    <string name="badge_mismatch">Mismatch</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_notifications">View order notifications</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_brand_logo">WholesaleFlow AI logo</string>
+    <string name="cd_shield_emblem">Flow Shield security emblem</string>
+    <string name="cd_empty_orders">No orders illustration</string>
+    <string name="cd_selected_slip">Selected order slip preview</string>
+    <string name="cd_hero_banner">Wholesale logistics banner</string>
+</resources>
